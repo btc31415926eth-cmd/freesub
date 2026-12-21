@@ -16,17 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇨🇱 CL 02 - xiaohe
-  type: vmess
-  server: 172.252.128.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇱 CL 03 - xiaohe
   type: ss
   server: 207.210.103.18
   port: 19999
@@ -40,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇨🇱 CL 01 - xiaohe
   - 🇨🇱 CL 02 - xiaohe
-  - 🇨🇱 CL 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇨🇱 CL 01 - xiaohe
   - 🇨🇱 CL 02 - xiaohe
-  - 🇨🇱 CL 03 - xiaohe
 rules:
 - MATCH,PROXIES
